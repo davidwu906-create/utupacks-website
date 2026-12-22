@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UTUPACKS is a specialized bikepacking bag OEM and ODM manufacturer in China, supporting cycling and outdoor brands from sampling to bulk production.">
+  <meta name="theme-color" content="#17251f">
+  <title>UTUPACKS | Bikepacking Bag OEM & ODM Manufacturer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #17251f;
+      --muted: #66736c;
+      --green: #253b30;
+      --lime: #c7e36b;
+      --paper: #f5f6f1;
+      --white: #fff;
+      --line: #dfe4dc;
+      --max: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: "DM Sans", sans-serif; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; object-fit: cover; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    .eyebrow { color: #718047; text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 700; }
+    h1,h2,h3 { font-family: "Manrope", sans-serif; line-height: 1.12; letter-spacing: -.04em; margin: 0; }
+    h1 { font-size: clamp(42px, 6vw, 76px); max-width: 800px; }
+    h2 { font-size: clamp(32px, 4vw, 48px); }
+    h3 { font-size: 21px; }
+    p { margin: 0; }
+    .topbar { background: var(--ink); color: #e9eee8; font-size: 12px; padding: 9px 0; }
+    .topbar .container { display:flex; justify-content:space-between; gap:20px; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(245,246,241,.94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(23,37,31,.08); }
+    .nav { min-height: 78px; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+    .logo { display:flex; align-items:center; width:236px; flex:0 0 auto; }
+    .logo img { width:100%; height:auto; object-fit:contain; }
+    .navlinks { display:flex; align-items:center; gap:28px; font-size:13px; font-weight:600; color:#44534a; }
+    .navright { display:flex; align-items:center; gap:14px; }
+    .lang { border:1px solid var(--line); background:transparent; padding:9px 12px; border-radius:3px; font:600 12px "DM Sans"; cursor:pointer; color:var(--ink); }
+    .menu-toggle { display:none; background:none; border:0; font-size:24px; cursor:pointer; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:15px 21px; background:var(--lime); color:var(--ink); border:1px solid var(--lime); font-size:13px; font-weight:700; transition:.2s; cursor:pointer; }
+    .btn:hover { background:#d7ed8c; transform:translateY(-2px); }
+    .btn-outline { background:transparent; border-color:rgba(255,255,255,.5); color:#fff; }
+    .btn-outline:hover { background:#fff; color:var(--ink); }
+    .hero { min-height:650px; display:flex; align-items:center; position:relative; color:white; background:linear-gradient(90deg,rgba(12,25,19,.82),rgba(12,25,19,.28)),url("https://images.unsplash.com/photo-1544191696-15693072a8a4?auto=format&fit=crop&w=2200&q=85") center 54%/cover; }
+    .hero-content { padding:110px 0 120px; }
+    .hero .eyebrow { color:var(--lime); margin-bottom:22px; }
+    .hero h1 { color:white; }
+    .hero p { color:#e0e7df; max-width:620px; margin:24px 0 32px; font-size:17px; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .hero-note { margin-top:62px; display:flex; align-items:center; gap:14px; color:#e4e9e3; font-size:12px; letter-spacing:.04em; }
+    .hero-note:before { content:""; width:42px; height:1px; background:var(--lime); }
+    section { padding:104px 0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:40px; margin-bottom:48px; }
+    .section-head p { max-width:430px; color:var(--muted); font-size:15px; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; }
+    .about-image { min-height:520px; position:relative; }
+    .about-image img { height:520px; }
+    .image-tag { position:absolute; right:-18px; bottom:28px; background:var(--lime); padding:22px 25px; max-width:210px; font:700 14px "Manrope"; line-height:1.35; }
+    .about-copy h2 { margin:15px 0 24px; }
+    .about-copy p { color:var(--muted); margin-bottom:18px; font-size:15px; }
+    .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; border-top:1px solid var(--line); margin-top:34px; padding-top:25px; }
+    .stat strong { display:block; font:800 28px "Manrope"; }
+    .stat span { color:var(--muted); font-size:12px; }
+    .products { background:#e9ede5; }
+    .product-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .product-card { background:white; }
+    .product-card img { height:245px; transition:transform .5s; }
+    .product-card:hover img { transform:scale(1.035); }
+    .product-image { overflow:hidden; }
+    .product-info { padding:22px 22px 24px; }
+    .product-info h3 { margin-bottom:8px; }
+    .product-info p { color:var(--muted); font-size:13px; }
+    .product-no { color:#87946c; font-size:10px; letter-spacing:.15em; font-weight:700; margin-bottom:9px; }
+    .services-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .service { padding:38px; background:white; border:1px solid var(--line); min-height:360px; display:flex; flex-direction:column; justify-content:space-between; }
+    .service-top { display:flex; justify-content:space-between; align-items:start; }
+    .service-num { font:700 12px "Manrope"; color:#8b986f; letter-spacing:.12em; }
+    .service h3 { font-size:29px; margin:30px 0 10px; }
+    .service .tagline { color:#718047; font-weight:700; font-size:13px; margin-bottom:17px; }
+    .service p { color:var(--muted); font-size:14px; max-width:480px; }
+    .service-foot { border-top:1px solid var(--line); padding-top:17px; margin-top:28px; color:#5b685f; font-size:12px; }
+    .capabilities { background:var(--green); color:white; }
+    .capabilities .section-head p { color:#c2cdc4; }
+    .cap-grid { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.2); }
+    .cap { padding:30px 24px 8px 0; }
+    .cap-icon { width:38px; height:38px; border:1px solid rgba(199,227,107,.6); color:var(--lime); display:grid; place-items:center; font-size:17px; margin-bottom:24px; }
+    .cap h3 { font-size:18px; margin-bottom:12px; }
+    .cap p { color:#c2cdc4; font-size:13px; }
+    .process-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:0; margin-top:48px; }
+    .step { padding:24px 20px 10px 0; border-top:1px solid #b8c1b8; position:relative; }
+    .step:before { content:""; position:absolute; top:-4px; left:0; width:7px; height:7px; border-radius:50%; background:#829b43; }
+    .step-num { color:#84935f; font-size:11px; letter-spacing:.15em; font-weight:700; }
+    .step h3 { font-size:17px; margin:15px 0 10px; }
+    .step p { color:var(--muted); font-size:12px; padding-right:12px; }
+    .cta { background:var(--ink); color:white; position:relative; overflow:hidden; }
+    .cta:after { content:""; position:absolute; width:500px; height:500px; border:1px solid rgba(199,227,107,.2); border-radius:50%; right:-120px; top:-230px; box-shadow:0 0 0 60px rgba(199,227,107,.035),0 0 0 120px rgba(199,227,107,.025); }
+    .cta-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:70px; position:relative; z-index:1; }
+    .cta h2 { margin:15px 0 20px; }
+    .cta-copy p { color:#c2cdc4; max-width:480px; margin-bottom:28px; }
+    .form { background:#fff; color:var(--ink); padding:30px; }
+    .form h3 { margin-bottom:20px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+    .field { display:flex; flex-direction:column; gap:6px; }
+    .field.full { grid-column:1/-1; }
+    .field label { font-size:11px; font-weight:700; color:#536057; }
+    .field input,.field select,.field textarea { width:100%; border:1px solid #dce2da; border-radius:0; padding:12px; font:13px "DM Sans"; color:var(--ink); background:#fbfcfa; outline:none; }
+    .field input:focus,.field select:focus,.field textarea:focus { border-color:#829b43; }
+    .field textarea { min-height:90px; resize:vertical; }
+    .form .btn { width:100%; margin-top:17px; }
+    footer { background:#101b16; color:#d7dfd7; padding:32px 0; }
+    .footer-row { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .footer-brand { display:block; width:190px; margin-bottom:10px; }
+    .footer-brand img { width:100%; height:auto; object-fit:contain; }
+    footer p,footer a { color:#aebbb1; font-size:12px; }
+    .footer-links { display:flex; gap:22px; }
+    .copyright { border-top:1px solid rgba(255,255,255,.12); margin-top:25px; padding-top:20px; display:flex; justify-content:space-between; gap:20px; }
+    @media(max-width:900px) {
+      .navlinks { gap:15px; }
+      .about-grid,.cta-grid { gap:40px; }
+      .cap-grid { grid-template-columns:repeat(2,1fr); }
+      .process-grid { grid-template-columns:repeat(3,1fr); row-gap:25px; }
+      .product-card img { height:200px; }
+    }
+    @media(max-width:680px) {
+      .container { width:min(100% - 32px,var(--max)); }
+      .topbar .container { justify-content:center; text-align:center; }
+      .topbar span:last-child { display:none; }
+      .nav { min-height:68px; }
+      .logo { width:184px; }
+      .menu-toggle { display:block; }
+      .navlinks { display:none; position:absolute; top:68px; left:0; right:0; background:var(--paper); padding:20px 24px 26px; flex-direction:column; align-items:flex-start; border-bottom:1px solid var(--line); }
+      .navlinks.open { display:flex; }
+      .navright { gap:8px; }
+      .hero { min-height:620px; background-position:58% center; }
+      .hero-content { padding:90px 0; }
+      .hero p { font-size:15px; }
+      section { padding:75px 0; }
+      .section-head { display:block; margin-bottom:32px; }
+      .section-head p { margin-top:18px; }
+      .about-grid,.cta-grid { grid-template-columns:1fr; }
+      .about-image { min-height:350px; }
+      .about-image img { height:350px; }
+      .image-tag { right:0; bottom:15px; }
+      .product-grid { grid-template-columns:1fr 1fr; gap:12px; }
+      .product-card img { height:155px; }
+      .product-info { padding:15px; }
+      .product-info h3 { font-size:16px; }
+      .product-info p { font-size:11px; }
+      .services-grid { grid-template-columns:1fr; }
+      .service { padding:27px; min-height:330px; }
+      .cap-grid { grid-template-columns:1fr 1fr; }
+      .cap { padding:24px 12px 8px 0; }
+      .cap h3 { font-size:16px; }
+      .process-grid { grid-template-columns:1fr 1fr; gap:18px; }
+      .step { padding-right:8px; }
+      .form { padding:22px; }
+      .form-grid { grid-template-columns:1fr; }
+      .field.full { grid-column:auto; }
+      .footer-row,.copyright { flex-direction:column; align-items:flex-start; }
+      .footer-links { flex-wrap:wrap; }
+    }
+      .contact-details { border:1px solid rgba(199,227,107,.35); padding:30px; align-self:center; }
+    .contact-details p { color:#c2cdc4; margin:12px 0 20px; overflow-wrap:anywhere; }
+    .contact-details a:not(.btn) { color:white; text-decoration:underline; }
+    .contact-details .eyebrow { margin-bottom:12px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container"><span data-en="Bikepacking Bag OEM & ODM Manufacturing">Bikepacking Bag OEM & ODM Manufacturing</span><span data-en="Based in China · Working with Global Brands">Based in China · Working with Global Brands</span></div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="UTUPACKS home"><img src="assets/utupacks-logo.png" alt="UTUPACKS bikepacking bags"></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#about" data-en="About Us">About Us</a>
+        <a href="#products" data-en="Products">Products</a>
+        <a href="#services" data-en="OEM & ODM">OEM & ODM</a>
+        <a href="#capabilities" data-en="Why UTUPACKS">Why UTUPACKS</a>
+        <a href="#process" data-en="Process">Process</a>
+        <a href="#contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="navright">
+        
+        <a class="btn" href="#contact" data-en="Request a Quote ↗">Request a Quote ↗</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="eyebrow" data-en="Specialized Bikepacking Bag Manufacturer">Specialized Bikepacking Bag Manufacturer</div>
+        <h1 data-en="Your Bikepacking Bag OEM & ODM Manufacturing Partner">Your Bikepacking Bag OEM & ODM Manufacturing Partner</h1>
+        <p data-en="Specialized in bikepacking and outdoor cycling bags. We help cycling brands turn product ideas, designs and samples into reliable, production-ready products.">Specialized in bikepacking and outdoor cycling bags. We help cycling brands turn product ideas, designs and samples into reliable, production-ready products.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact" data-en="Discuss Your Project ↗">Discuss Your Project ↗</a>
+          <a class="btn btn-outline" href="#products" data-en="Explore Products">Explore Products</a>
+        </div>
+        <div class="hero-note" data-en="Your Ideas. Our Expertise. Built for the Ride.">Your Ideas. Our Expertise. Built for the Ride.</div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1511994298241-608e28f14b9d?auto=format&fit=crop&w=1100&q=85" alt="Cyclist riding on an outdoor trail">
+          <div class="image-tag" data-en="Focused on cycling bags. Built around real manufacturing experience.">Focused on cycling bags. Built around real manufacturing experience.</div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow" data-en="About UTUPACKS">About UTUPACKS</div>
+          <h2 data-en="Specialized in Bikepacking. Focused on Manufacturing.">Specialized in Bikepacking. Focused on Manufacturing.</h2>
+          <p data-en="UTUPACKS is a China-based manufacturer specializing in bikepacking bags and outdoor cycling accessories.">UTUPACKS is a China-based manufacturer specializing in bikepacking bags and outdoor cycling accessories.</p>
+          <p data-en="With years of experience in outdoor cycling bag manufacturing, we understand the materials, construction methods and functional details required for products made for the ride.">With years of experience in outdoor cycling bag manufacturing, we understand the materials, construction methods and functional details required for products made for the ride.</p>
+          <p data-en="Our in-house sampling team works closely with customers to develop and refine products based on their designs, drawings, reference samples or concepts. From initial sampling to bulk production, we focus on practical solutions, consistent quality and dependable manufacturing support.">Our in-house sampling team works closely with customers to develop and refine products based on their designs, drawings, reference samples or concepts. From initial sampling to bulk production, we focus on practical solutions, consistent quality and dependable manufacturing support.</p>
+          <div class="stats">
+            <div class="stat"><strong>OEM + ODM</strong><span data-en="Flexible cooperation models">Flexible cooperation models</span></div>
+            <div class="stat"><strong>In-house</strong><span data-en="Sampling team support">Sampling team support</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="eyebrow" data-en="Our Product Range">Our Product Range</div><h2 data-en="Bikepacking Bags & Cycling Accessories">Bikepacking Bags & Cycling Accessories</h2></div>
+          <p data-en="A focused product range for cycling brands, outdoor retailers, wholesalers and distributors.">A focused product range for cycling brands, outdoor retailers, wholesalers and distributors.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1593766827228-8737b9cd6cc1?auto=format&fit=crop&w=800&q=80" alt="Bikepacking saddle bag"></div><div class="product-info"><div class="product-no">01 / STORAGE</div><h3>Saddle Bags</h3><p data-en="Custom saddle packs for bikepacking and long-distance cycling.">Custom saddle packs for bikepacking and long-distance cycling.</p></div></article>
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80" alt="Bikepacking frame bag"></div><div class="product-info"><div class="product-no">02 / STORAGE</div><h3>Frame Bags</h3><p data-en="Custom frame storage solutions in different shapes and sizes.">Custom frame storage solutions in different shapes and sizes.</p></div></article>
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=800&q=80" alt="Cycling handlebar bag"></div><div class="product-info"><div class="product-no">03 / STORAGE</div><h3>Handlebar Bags</h3><p data-en="Practical handlebar storage for cycling adventures.">Practical handlebar storage for cycling adventures.</p></div></article>
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=800&q=80" alt="Bicycle top tube bag"></div><div class="product-info"><div class="product-no">04 / STORAGE</div><h3>Top Tube Bags</h3><p data-en="Compact and accessible storage for everyday rides.">Compact and accessible storage for everyday rides.</p></div></article>
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80" alt="Cycling accessories"></div><div class="product-info"><div class="product-no">05 / ACCESSORIES</div><h3>Bikepacking Accessories</h3><p data-en="Additional storage solutions for different cycling needs.">Additional storage solutions for different cycling needs.</p></div></article>
+          <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1520975958225-5f61d8c7f8a2?auto=format&fit=crop&w=800&q=80" alt="Outdoor waist and body bag"></div><div class="product-info"><div class="product-no">06 / ON-BODY</div><h3>On-body Bags</h3><p data-en="Lightweight bags for riding and outdoor activities.">Lightweight bags for riding and outdoor activities.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="eyebrow" data-en="How We Work With You">How We Work With You</div><h2 data-en="OEM & ODM Services">OEM & ODM Services</h2></div>
+          <p data-en="Whether you have a complete product specification or an early-stage concept, we provide manufacturing support to move your project forward.">Whether you have a complete product specification or an early-stage concept, we provide manufacturing support to move your project forward.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service">
+            <div><div class="service-top"><span class="eyebrow">OEM MANUFACTURING</span><span class="service-num">01 / 02</span></div><h3 data-en="Your Design. Our Manufacturing.">Your Design. Our Manufacturing.</h3><div class="tagline" data-en="For brands with established product designs.">For brands with established product designs.</div><p data-en="Have a finished design, technical drawing or reference sample? We help bring it into production through sample development, material sourcing, construction refinement and bulk manufacturing.">Have a finished design, technical drawing or reference sample? We help bring it into production through sample development, material sourcing, construction refinement and bulk manufacturing.</p></div>
+            <div class="service-foot" data-en="Design files · Reference samples · Sampling · Bulk production">Design files · Reference samples · Sampling · Bulk production</div>
+          </article>
+          <article class="service">
+            <div><div class="service-top"><span class="eyebrow">ODM DEVELOPMENT</span><span class="service-num">02 / 02</span></div><h3 data-en="Your Concept. Our Manufacturing Experience.">Your Concept. Our Manufacturing Experience.</h3><div class="tagline" data-en="For brands developing or refining a product.">For brands developing or refining a product.</div><p data-en="Starting with an idea or an existing product reference? We work with you to develop practical bag solutions by refining materials, dimensions, construction and functional details, supported by our sampling team and manufacturing experience.">Starting with an idea or an existing product reference? We work with you to develop practical bag solutions by refining materials, dimensions, construction and functional details, supported by our sampling team and manufacturing experience.</p></div>
+            <div class="service-foot" data-en="Product concept · Material selection · Structure refinement · Sampling">Product concept · Material selection · Structure refinement · Sampling</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities" id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="eyebrow" style="color:var(--lime)" data-en="The UTUPACKS Difference">The UTUPACKS Difference</div><h2 data-en="A Manufacturing Partner That Understands Bikepacking Bags.">A Manufacturing Partner That Understands Bikepacking Bags.</h2></div>
+          <p data-en="We combine focused product experience, hands-on sampling and flexible manufacturing to support your brand and supply needs.">We combine focused product experience, hands-on sampling and flexible manufacturing to support your brand and supply needs.</p>
+        </div>
+        <div class="cap-grid">
+          <div class="cap"><div class="cap-icon">↗</div><h3 data-en="Bikepacking Expertise">Bikepacking Expertise</h3><p data-en="Years of experience focused on outdoor cycling bags and their functional requirements.">Years of experience focused on outdoor cycling bags and their functional requirements.</p></div>
+          <div class="cap"><div class="cap-icon">⌁</div><h3 data-en="In-house Sampling Team">In-house Sampling Team</h3><p data-en="Practical sample development, construction adjustments and detail refinement.">Practical sample development, construction adjustments and detail refinement.</p></div>
+          <div class="cap"><div class="cap-icon">＋</div><h3 data-en="Flexible OEM & ODM">Flexible OEM & ODM</h3><p data-en="Solutions based on your designs, drawings, reference products or concepts.">Solutions based on your designs, drawings, reference products or concepts.</p></div>
+          <div class="cap"><div class="cap-icon">✓</div><h3 data-en="Direct Factory Support">Direct Factory Support</h3><p data-en="Direct coordination on materials, samples, production and quality matters.">Direct coordination on materials, samples, production and quality matters.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="eyebrow" data-en="A Straightforward Workflow">A Straightforward Workflow</div>
+        <h2 data-en="From First Discussion to Bulk Production.">From First Discussion to Bulk Production.</h2>
+        <div class="process-grid">
+          <div class="step"><div class="step-num">STEP 01</div><h3 data-en="Project Discussion">Project Discussion</h3><p data-en="Share your designs, reference samples, requirements and target specifications.">Share your designs, reference samples, requirements and target specifications.</p></div>
+          <div class="step"><div class="step-num">STEP 02</div><h3 data-en="Material & Construction Review">Material & Construction Review</h3><p data-en="Discuss suitable fabrics, components, dimensions and construction details.">Discuss suitable fabrics, components, dimensions and construction details.</p></div>
+          <div class="step"><div class="step-num">STEP 03</div><h3 data-en="Sample Development">Sample Development</h3><p data-en="Our sampling team prepares prototypes for review, testing and refinement.">Our sampling team prepares prototypes for review, testing and refinement.</p></div>
+          <div class="step"><div class="step-num">STEP 04</div><h3 data-en="Sample Approval">Sample Approval</h3><p data-en="Confirm final specifications and sample details before production.">Confirm final specifications and sample details before production.</p></div>
+          <div class="step"><div class="step-num">STEP 05</div><h3 data-en="Bulk Manufacturing">Bulk Manufacturing</h3><p data-en="Move into production with quality checks and order coordination.">Move into production with quality checks and order coordination.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container cta-grid">
+        <div class="cta-copy">
+          <div class="eyebrow" style="color:var(--lime)" data-en="Start a Conversation">Start a Conversation</div>
+          <h2 data-en="Let's Build Your Next Bikepacking Bag Project.">Let's Build Your Next Bikepacking Bag Project.</h2>
+          <p data-en="Whether you are developing a new product or looking for a reliable manufacturing partner, UTUPACKS is ready to support your next project.">Whether you are developing a new product or looking for a reliable manufacturing partner, UTUPACKS is ready to support your next project.</p>
+          <a class="btn" href="mailto:sales@utupacks.com?subject=UTUPACKS%20Project%20Inquiry" data-en="Email Our Team ↗">Email Our Team ↗</a>
+        </div>
+        <div class="contact-details">
+          <div class="eyebrow" style="color:var(--lime)">Get in Touch</div>
+          <p><a href="mailto:sales@utupacks.com">sales@utupacks.com</a></p>
+          <a class="btn" href="https://wa.me/8615959299022" target="_blank" rel="noopener noreferrer">Contact on WhatsApp ↗</a>
+          <p>+86 159 5929 9022</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+        <div><div class="footer-brand"><img src="assets/utupacks-logo-footer.png" alt="UTUPACKS"></div><p data-en="Bikepacking Bag OEM & ODM Manufacturing">Bikepacking Bag OEM & ODM Manufacturing</p></div>
+        <div class="footer-links"><a href="#about">About</a><a href="#products">Products</a><a href="#services">OEM & ODM</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="copyright"><p>© <span id="year"></span> UTUPACKS. All rights reserved.</p><p data-en="Built for the ride.">Built for the ride.</p></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("navlinks").classList.toggle("open");
+    });
+    document.querySelectorAll("#navlinks a").forEach(a => a.addEventListener("click", () => {
+      document.getElementById("navlinks").classList.remove("open");
+    }));
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+  </script>
+</body>
+</html>
